@@ -1,13 +1,14 @@
+<p align="center">
+  <img src="./banner.png" alt="Achilles" width="540">
+</p>
 
+<p align="center">
+  Building readable programming languages, developer tools, and creative software.
+</p>
 
+---
 
-<!--
+### Projects
 
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+- **[SayLang](https://github.com/AchillesOrg/saylang)** — A readable, bracket-free plain-English programming language (`.pl`) with prebuilt libraries, pipes, CLI flags, standalone macOS/Windows apps, and the built-in `nana` TUI editor.
+- **[Kestral Studio](https://github.com/AchillesOrg/Kestral-Studio)** — Companion studio for the Kestral language.
