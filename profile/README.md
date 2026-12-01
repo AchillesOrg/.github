@@ -35,6 +35,7 @@ Every Achilles language shares a few core principles:
 
 ### Ecosystem & Tools
 
+- **[AchillesHub](https://github.com/AchillesOrg/AchillesHub)** — Minimalist self-hosted Git forge with native Achilles language detection, syntax highlighting, offline Explain Mode, DPL licence badges, and Cloudflare Tunnel support.
 - **[Kestral Studio](https://github.com/AchillesOrg/Kestral-Studio)** — Companion studio for the Kestral language.
 - **[Daniel Public License](https://github.com/AchillesOrg/daniel-public-license)** — Achilles' official open-source software licence (also the first document written in DPL).
 - **[Daniel App Factory](https://github.com/AchillesOrg/daniel-app-factory)** — Application tooling under AchillesOrg.
