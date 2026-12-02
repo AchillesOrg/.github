@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>Small languages. Native performance.</strong><br/>
-  Building readable programming languages, developer tools, and creative software.
+  <strong>Our code "works"</strong><br/>
+  Programming languages, developer tools, and creative software.
 </p>
 
 ---
